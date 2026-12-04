@@ -10,6 +10,8 @@ Résultats des matchs internationaux depuis 1872 :
 https://github.com/martj42/international_results (licence CC0)
 
 ## Installation et lancement
+```bash
 pip install -r requirements.txt
 python src/download.py   # télécharge les données dans data/raw/
-python src/clean.py      # nettoie et crée data/processed/matches.csvs
+python src/clean.py      # nettoie et crée data/processed/matches.csv
+```
