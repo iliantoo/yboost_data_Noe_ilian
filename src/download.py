@@ -3,7 +3,7 @@ import pandas as pd
 
 # 1. Configuration des URLs et du dossier de destination
 BASE_URL = "https://raw.githubusercontent.com/martj42/international_results/master/"
-DATA_DIR = "data"
+DATA_DIR = "data/raw"
 FILES = ["results.csv", "shootouts.csv", "former_names.csv", "goalscorers.csv"]
 
 os.makedirs(DATA_DIR, exist_ok=True)
